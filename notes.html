@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="notes-container">
+        <h2 id="welcome"></h2>
+        <textarea id="noteInput" placeholder="Write your note..."></textarea>
+        <button onclick="saveNote()">Save Note</button>
+        <h3>Your Saved Notes:</h3>
+        <ul id="notesList"></ul>
+        <button onclick="logout()">Logout</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

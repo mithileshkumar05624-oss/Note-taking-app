@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container, .notes-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px #aaa;
+  width: 300px;
+}
+
+input, textarea, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+#error-msg {
+  color: red;
+  font-size: 14px;
+}
+
+
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.delete-btn:hover {
+  color: darkred;
+}
+
+
+#notesList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  
+  padding: 5px 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 14px;
+  cursor: pointer;
+  width:55px;
+  height:25px;
+}
+
+.delete-btn:hover {
+  color: darkred;
+}
+
+
+
+@media (max-width: 600px) {
+  .login-container, .notes-container {
+    width: 90%;   
+    padding: 15px;
+  }
+
+  #notesList li {
+    flex-wrap: wrap;   
+    justify-content: space-between;
+  }
+
+  #notesList li span {
+    flex: 1;  
+    word-wrap: break-word;
+  }
+
+  .delete-btn {
+    font-size: 16px;  
+    margin-left: 5px;
+  }
+
+  input, textarea, button {
+    font-size: 16px;  
+  }
+}
